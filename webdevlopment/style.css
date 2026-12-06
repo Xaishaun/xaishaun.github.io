@@ -1,0 +1,824 @@
+/* SITE-WIDE STYLES */
+
+:root {
+    --navy: #0b1f33;
+    --white: #ffffff;
+    --gold: #c9a227;
+    --ink: #172b3d;
+    --light: #f3f5f7;
+    --muted: #5a6874;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+body {
+    margin: 0;
+    background-color: var(--light);
+    color: var(--ink);
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+img,
+video {
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+a {
+    color: #174f75;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+.content-width {
+    width: min(1100px, 92%);
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* HEADINGS */
+
+h1 {
+    margin: 0 0 18px;
+    color: var(--heading-color, var(--navy));
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 800;
+    line-height: 1.2;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 0;
+    color: var(--navy);
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+h3 {
+    color: var(--navy);
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 1.2rem;
+}
+
+p {
+    margin-top: 0;
+    color: var(--ink);
+}
+
+.eyebrow {
+    margin-bottom: 8px;
+    color: var(--gold);
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.page-intro {
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.page-intro > p:not(.eyebrow) {
+    max-width: 760px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* HOME PAGE */
+
+.hero {
+    --heading-color: var(--white);
+    padding: clamp(75px, 11vw, 125px) 24px;
+    background-color: var(--navy);
+    background-image:
+        linear-gradient(rgba(11, 31, 51, 0.76), rgba(11, 31, 51, 0.82)),
+        url("football.jpeg");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+}
+
+.hero-content {
+    width: min(800px, 100%);
+    margin: 0 auto;
+}
+
+.hero .eyebrow {
+    color: #f0cf63;
+}
+
+.hero p:not(.eyebrow) {
+    max-width: 680px;
+    margin: 0 auto 28px;
+    color: var(--white);
+    font-size: clamp(1rem, 2vw, 1.15rem);
+}
+
+.hero-button,
+.resume-link {
+    display: inline-block;
+    padding: 13px 23px;
+    border: 2px solid var(--gold);
+    border-radius: 6px;
+    background-color: var(--gold);
+    color: var(--navy);
+    font-weight: 800;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.hero-button:hover,
+.resume-link:hover {
+    transform: translateY(-2px);
+    background-color: var(--white);
+    color: var(--navy);
+}
+
+.home-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(240px, 0.75fr);
+    align-items: center;
+    gap: 40px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.home-copy h2 {
+    text-align: left;
+}
+
+.home-copy p {
+    font-size: 1rem;
+}
+
+.home-headshot {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    max-height: 420px;
+    margin: 0 auto;
+    border: 4px solid var(--gold);
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-weight: 700;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+.stats-section {
+    padding: 45px 0 50px;
+    background-color: #e6ebef;
+    text-align: center;
+}
+
+.stats-section h2 {
+    margin-bottom: 8px;
+}
+
+.stat-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 130px;
+    padding: 20px;
+    border-top: 4px solid var(--gold);
+    border-radius: 8px;
+    background-color: var(--white);
+    box-shadow: 0 5px 18px rgba(11, 31, 51, 0.08);
+}
+
+.stat-card strong {
+    color: var(--navy);
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.stat-card span {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.video-section {
+    padding-top: 45px;
+    padding-bottom: 55px;
+    text-align: center;
+}
+
+.resume-video {
+    display: block;
+    width: min(720px, 100%);
+    margin: 0 auto;
+    border-radius: 8px;
+    background-color: #000000;
+}
+
+/* ABOUT PAGE */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas:
+        "heading heading"
+        "headshot paragraph"
+        "education video"
+        "skills video"
+        "resume resume";
+    align-items: start;
+    gap: 24px;
+    margin-top: 35px;
+    margin-bottom: 45px;
+    padding: 28px;
+    border-radius: 12px;
+    background-color: var(--white);
+    box-shadow: 0 6px 24px rgba(11, 31, 51, 0.07);
+}
+
+.about-heading {
+    grid-area: heading;
+}
+
+.about-headshot {
+    grid-area: headshot;
+    text-align: center;
+}
+
+.about-paragraph {
+    grid-area: paragraph;
+}
+
+.about-education {
+    grid-area: education;
+}
+
+.about-skills {
+    grid-area: skills;
+}
+
+.about-resume {
+    grid-area: resume;
+    text-align: center;
+}
+
+.about-video {
+    grid-area: video;
+    text-align: center;
+}
+
+.about-grid h1,
+.about-grid h2,
+.about-grid h3,
+.about-grid p,
+.about-grid li {
+    color: var(--ink);
+}
+
+.about-grid .eyebrow {
+    color: #9a7710;
+}
+
+.about-grid h2 {
+    margin-bottom: 12px;
+}
+
+.about-paragraph p {
+    margin-bottom: 13px;
+}
+
+.about-headshot img {
+    width: 100%;
+    max-width: 330px;
+    max-height: 430px;
+    border: 4px solid var(--gold);
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.panel {
+    padding: 20px;
+    border-left: 4px solid var(--gold);
+    border-radius: 7px;
+    background-color: #f3f5f7;
+}
+
+.about-education ul {
+    margin-bottom: 0;
+    padding-left: 22px;
+}
+
+.about-education li {
+    margin-bottom: 8px;
+}
+
+.about-skills ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.about-skills li {
+    padding: 8px 10px;
+    border-radius: 5px;
+    background-color: #e6ebef;
+    font-weight: 600;
+}
+
+.about-video {
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f3f5f7;
+}
+
+.about-video h2 {
+    text-align: center;
+}
+
+.about-video .resume-video {
+    width: 100%;
+}
+
+.about-resume {
+    padding: 22px;
+    border-radius: 8px;
+    background-color: #e6ebef;
+}
+
+.about-resume p {
+    margin-bottom: 14px;
+}
+
+/* CAREER PAGE */
+
+.career-content {
+    padding-top: 40px;
+    padding-bottom: 50px;
+}
+
+.career-intro {
+    margin-bottom: 30px;
+}
+
+.career-card {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 25px;
+    padding: 24px;
+    border-radius: 10px;
+    background-color: var(--white);
+    box-shadow: 0 5px 18px rgba(11, 31, 51, 0.07);
+}
+
+.career-card:nth-of-type(odd) {
+    background-color: #eef1f4;
+}
+
+.career-image {
+    margin: 0;
+}
+
+.career-image img {
+    display: block;
+    width: 100%;
+    max-height: 300px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.career-image figcaption {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.career-text h2 {
+    margin-bottom: 12px;
+}
+
+.career-table {
+    margin-top: 35px;
+    padding: 24px;
+    border-radius: 10px;
+    background-color: var(--white);
+    box-shadow: 0 5px 18px rgba(11, 31, 51, 0.07);
+}
+
+.career-table h2 {
+    text-align: center;
+}
+
+.table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.table-scroll:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+.career-table table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.career-table caption {
+    padding: 10px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.career-table th,
+.career-table td {
+    min-width: 130px;
+    padding: 13px;
+    border: 1px solid #d5dce2;
+}
+
+.career-table th {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+.career-table tbody tr:nth-child(even) {
+    background-color: #eef1f4;
+}
+
+.career-table tbody tr:hover {
+    background-color: #f7edc9;
+}
+
+/* REFLECTION PAGE */
+
+.reflection-content {
+    padding-top: 40px;
+    padding-bottom: 55px;
+}
+
+.reflection-box {
+    padding: clamp(22px, 4vw, 40px);
+    border-left: 5px solid var(--gold);
+    border-radius: 10px;
+    background-color: var(--white);
+    box-shadow: 0 6px 24px rgba(11, 31, 51, 0.07);
+}
+
+.reflection-box p {
+    margin-bottom: 22px;
+    font-size: 1rem;
+    line-height: 1.85;
+}
+
+.reflection-box p:last-child {
+    margin-bottom: 0;
+}
+
+.first-paragraph::first-letter {
+    float: left;
+    padding: 4px 7px 0 0;
+    color: var(--gold);
+    font-size: 2.6rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+/* CONTACT PAGE */
+
+.contact-container {
+    width: min(680px, 92%);
+    margin: 40px auto 55px;
+    padding: clamp(20px, 4vw, 34px);
+    border: 1px solid #dce2e7;
+    border-radius: 12px;
+    background-color: var(--white);
+    box-shadow: 0 8px 24px rgba(11, 31, 51, 0.08);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form label {
+    margin-top: 8px;
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 12px;
+    border: 1px solid #9aa8b4;
+    border-radius: 6px;
+    background-color: var(--white);
+    color: var(--ink);
+    font: inherit;
+}
+
+.contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-form button {
+    min-height: 48px;
+    margin-top: 14px;
+    padding: 12px 18px;
+    border: 2px solid var(--navy);
+    border-radius: 6px;
+    background-color: var(--navy);
+    color: var(--white);
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    border-color: var(--gold);
+    background-color: var(--gold);
+    color: var(--navy);
+}
+
+.form-note {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 0.88rem;
+    text-align: center;
+}
+
+/* SHARED FOOTER */
+
+.footer {
+    padding: 28px 18px;
+    background-color: var(--navy);
+    background-image:
+        linear-gradient(rgba(11, 31, 51, 0.88), rgba(11, 31, 51, 0.92)),
+        url("football.jpeg");
+    background-position: center;
+    background-size: cover;
+    color: var(--white);
+    text-align: center;
+}
+
+.footer h2,
+.footer h3 {
+    margin-bottom: 12px;
+    color: #f0cf63;
+    text-align: center;
+}
+
+.footer p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 8px 0;
+    color: var(--white);
+}
+
+.footer a {
+    color: var(--white);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer a:hover,
+.footer a:focus-visible {
+    color: #f0cf63;
+}
+
+.footer-icon {
+    display: inline-flex;
+    align-items: center;
+}
+
+.footer img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.footer-credit {
+    margin-top: 18px !important;
+    color: #e1e7ec !important;
+    font-size: 0.85rem;
+}
+
+/* TABLET LAYOUT */
+
+@media screen and (max-width: 850px) {
+    .about-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas:
+            "heading heading"
+            "headshot paragraph"
+            "education education"
+            "video video"
+            "skills skills"
+            "resume resume";
+    }
+
+    .about-video .resume-video {
+        max-width: 680px;
+    }
+}
+
+/* MOBILE LAYOUT */
+
+@media screen and (max-width: 650px) {
+    .home-intro {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .home-copy h2 {
+        text-align: center;
+    }
+
+    .home-headshot {
+        max-width: 300px;
+    }
+
+    .stat-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .career-card {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 18px;
+    }
+
+    .career-text h2 {
+        text-align: center;
+    }
+
+    .career-table {
+        padding: 16px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "heading"
+            "headshot"
+            "paragraph"
+            "education"
+            "video"
+            "skills"
+            "resume";
+        gap: 18px;
+        margin-top: 22px;
+        padding: 18px;
+    }
+
+    .about-headshot img {
+        max-width: 280px;
+    }
+
+    .about-skills ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-container {
+        margin-top: 25px;
+        margin-bottom: 35px;
+    }
+
+    .footer p {
+        gap: 7px;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* ABOUT PAGE PRINT STYLES */
+
+@media print {
+    @page {
+        margin: 1in;
+    }
+
+    body.about-page {
+        background: #ffffff;
+        color: #000000;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 12pt;
+    }
+
+    .about-page * {
+        visibility: hidden;
+    }
+
+    .about-page .about-heading h1,
+    .about-page .about-paragraph,
+    .about-page .about-paragraph *,
+    .about-page .about-education,
+    .about-page .about-education *,
+    .about-page .footer,
+    .about-page .footer * {
+        visibility: visible;
+    }
+
+    .about-page .site-header,
+    .about-page .about-headshot,
+    .about-page .about-skills,
+    .about-page .about-video,
+    .about-page .about-resume,
+    .about-page .footer img {
+        display: none !important;
+    }
+
+    .about-page .about-grid {
+        display: block;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        background: #ffffff;
+        color: #000000;
+        box-shadow: none;
+    }
+
+    .about-page .about-heading h1 {
+        position: static;
+        margin: 0 0 16px;
+        color: #000000;
+        font-family: Georgia, "Times New Roman", serif;
+        text-align: left;
+    }
+
+    .about-page .about-paragraph,
+    .about-page .about-education,
+    .about-page .about-paragraph *,
+    .about-page .about-education * {
+        color: #000000;
+        background: #ffffff;
+        border: 0;
+        box-shadow: none;
+    }
+
+    .about-page .footer {
+        position: static;
+        margin-top: 20px;
+        padding: 0;
+        background: #ffffff;
+        color: #000000;
+        text-align: left;
+    }
+
+    .about-page .footer h2,
+    .about-page .footer p,
+    .about-page .footer a {
+        color: #000000;
+        text-align: left;
+    }
+}

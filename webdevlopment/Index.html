@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+    Name: Xaishaun Edwards
+    Date: 9/9/2026
+    Course: Web Design Development
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Xaishaun Edwards</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="Index.html">
+            <img src="logo.jpeg" alt="Xaishaun Edwards logo" class="logo">
+        </a>
+        <nav aria-label="Main navigation">
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Toggle navigation menu">☰</label>
+            <ul class="nav-menu">
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li class="dropdown">
+                    <a href="Career.html">Career</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Career.html#clearsprings">Clear Springs</a></li>
+                        <li><a href="Career.html#houston">Houston Christian</a></li>
+                        <li><a href="Career.html#missouri">Missouri</a></li>
+                    </ul>
+                </li>
+                <li><a href="Reflection.html">Reflection</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">STUDENT ATHLETE • FOOTBALL</p>
+                <h1>Working Towards the Next Level</h1>
+                <p>My goal is to keep improving as a football player and work towards making it to the NFL.</p>
+                <a href="Career.html" class="hero-button">Explore My Football Career</a>
+            </div>
+        </section>
+
+        <section class="home-intro content-width">
+            <div class="home-copy">
+                <h2>My Football Journey</h2>
+                <p>Football has been an important part of my life. It has helped me develop discipline, determination, teamwork, and leadership. My goal is to continue developing as a player and pursue opportunities to play football at the highest level.</p>
+                <p>My football journey started at Clear Springs High School and continued at Houston Christian University. My experiences on and off the field have helped me grow as both a player and a person. I am now working toward the next step in my career at the University of Missouri.</p>
+                <a href="About.html" class="text-link">Learn more about me</a>
+            </div>
+            <img src="headshot.png" alt="Headshot of Xaishaun Edwards" class="home-headshot">
+        </section>
+
+        <section class="stats-section">
+            <div class="content-width">
+                <h2>2025 Season Highlights</h2>
+                <p>During the 2025 season at Houston Christian, I recorded the following statistics:</p>
+                <div class="stat-cards">
+                    <div class="stat-card"><strong>1,019</strong><span>Rushing yards</span></div>
+                    <div class="stat-card"><strong>12</strong><span>Touchdowns</span></div>
+                    <div class="stat-card"><strong>5.3</strong><span>Yards per carry</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-section content-width">
+            <h2>Football Highlight</h2>
+            <video class="resume-video" controls preload="metadata">
+                <source src="resume video.mp4" type="video/mp4">
+                Your browser does not support this video.
+            </video>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <h2>Contact Information</h2>
+        <p>
+            <a href="tel:4097501894" class="footer-icon" aria-label="Call 409-750-1894">
+                <img src="fb.ico" alt="">
+            </a>
+            <a href="tel:4097501894">409-750-1894</a>
+        </p>
+        <p>
+            <a href="mailto:XAISHAUNEDWARDS@hotmail.com" class="footer-icon" aria-label="Email Xaishaun Edwards">
+                <img src="checkmark.ico" alt="">
+            </a>
+            <a href="mailto:XAISHAUNEDWARDS@hotmail.com">XAISHAUNEDWARDS@hotmail.com</a>
+        </p>
+        <p class="footer-credit">Xaishaun Edwards | 9/9/2026</p>
+    </footer>
+</body>
+</html>
