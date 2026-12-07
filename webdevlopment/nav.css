@@ -1,0 +1,198 @@
+.site-header {
+    position: relative;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 30px;
+    background-color: #0b1f33;
+}
+
+/* website logo */
+.brand {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo {
+    display: block;
+    width: 80px;
+    height: auto;
+}
+
+/* navigation area */
+.site-header nav {
+    position: relative;
+}
+
+/* menu links */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-menu li {
+    position: relative;
+}
+
+.nav-menu a {
+    display: block;
+    padding: 11px 13px;
+    border-radius: 5px;
+    color: #ffffff;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+/* link hover */
+.nav-menu a:hover,
+.nav-menu a:focus-visible {
+    color: #c9a227;
+    background-color: rgba(255, 255, 255, 0.10);
+    outline: 2px solid #c9a227;
+    outline-offset: 2px;
+}
+
+/* career dropdown */
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    margin: 0;
+    padding: 7px;
+    list-style: none;
+    border: 1px solid #c9a227;
+    border-radius: 7px;
+    background-color: #0b1f33;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* show dropdown */
+.dropdown:hover > .dropdown-menu,
+.dropdown:focus-within > .dropdown-menu {
+    display: block;
+}
+
+/* mobile checkbox */
+
+.menu-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+/* menu button */
+.hamburger {
+    display: none;
+    color: #ffffff;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* button focus */
+.menu-toggle:focus-visible + .hamburger {
+    outline: 2px solid #c9a227;
+    outline-offset: 5px;
+}
+
+/* phone navigation */
+
+@media screen and (max-width: 768px) {
+    .site-header {
+        padding: 12px 18px;
+    }
+
+    .logo {
+        width: 68px;
+    }
+
+    /* show menu button */
+    .hamburger {
+        display: block;
+        padding: 5px 8px;
+    }
+
+    /* hidden menu */
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: calc(100% + 12px);
+        right: -18px;
+        left: auto;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: min(300px, 100vw);
+        max-height: calc(100vh - 100px);
+        overflow-y: auto;
+        padding: 10px 14px 15px;
+        border-top: 2px solid #c9a227;
+        background-color: #0b1f33;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    /* open menu */
+    #menu-toggle:checked ~ .nav-menu {
+        display: flex;
+    }
+
+    .nav-menu li {
+        width: 100%;
+    }
+
+    .nav-menu a {
+        padding: 12px;
+        font-size: 1rem;
+    }
+
+    /* phone career links */
+
+    .dropdown-menu {
+        display: block;
+        position: static;
+        min-width: 0;
+        margin: 0 0 6px 12px;
+        padding: 0 0 0 8px;
+        border: 0;
+        border-left: 2px solid #c9a227;
+        border-radius: 0;
+        background-color: rgba(255, 255, 255, 0.06);
+        box-shadow: none;
+    }
+
+    .dropdown-menu a {
+        padding: 10px 12px;
+        font-size: 0.92rem;
+    }
+}
+
+/* small phones */
+
+@media screen and (max-width: 380px) {
+    .site-header {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .nav-menu {
+        right: -12px;
+    }
+}
